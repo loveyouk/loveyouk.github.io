@@ -7,8 +7,8 @@
         <generator>Hugo -- gohugo.io</generator>
         <language>zh-cn</language>
         <copyright>loveyouk</copyright>
-        <lastBuildDate>Thu, 09 Jan 2025 14:34:17 +0000</lastBuildDate><atom:link href="https://loveyouk.top/page/index.xml" rel="self" type="application/rss+xml" /><item>
-        <title>Archives</title>
+        <lastBuildDate>Fri, 07 Feb 2025 12:31:30 +0000</lastBuildDate><atom:link href="https://loveyouk.top/page/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>归档</title>
         <link>https://loveyouk.top/archives/</link>
         <pubDate>Tue, 28 May 2019 00:00:00 +0000</pubDate>
         
@@ -16,11 +16,29 @@
         <description></description>
         </item>
         <item>
-        <title>Links</title>
-        <link>https://loveyouk.top/links/</link>
+        <title>关于</title>
+        <link>https://loveyouk.top/%E5%85%B3%E4%BA%8E/</link>
         <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
         
-        <guid>https://loveyouk.top/links/</guid>
+        <guid>https://loveyouk.top/%E5%85%B3%E4%BA%8E/</guid>
+        <description>&lt;p&gt;Hello，欢迎来到我的blog。这里存放一些SAS 技术日志，个人旅拍的图片，and一些碎碎念。&lt;/br&gt;
+感谢你的访问，希望能对你有所帮助，如有疑问，欢迎留言讨论，THX。&lt;/p&gt;
+</description>
+        </item>
+        <item>
+        <title>搜索</title>
+        <link>https://loveyouk.top/search/</link>
+        <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+        
+        <guid>https://loveyouk.top/search/</guid>
+        <description></description>
+        </item>
+        <item>
+        <title>友链</title>
+        <link>https://loveyouk.top/%E5%8F%8B%E9%93%BE/</link>
+        <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+        
+        <guid>https://loveyouk.top/%E5%8F%8B%E9%93%BE/</guid>
         <description>&lt;p&gt;To use this feature, add &lt;code&gt;links&lt;/code&gt; section to frontmatter.&lt;/p&gt;
 &lt;p&gt;This page&amp;rsquo;s frontmatter:&lt;/p&gt;
 &lt;div class=&#34;highlight&#34;&gt;&lt;div class=&#34;chroma&#34;&gt;
@@ -48,24 +66,6 @@
 &lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
 &lt;/div&gt;
 &lt;/div&gt;&lt;p&gt;&lt;code&gt;image&lt;/code&gt; field accepts both local and external images.&lt;/p&gt;
-</description>
-        </item>
-        <item>
-        <title>Search</title>
-        <link>https://loveyouk.top/search/</link>
-        <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-        
-        <guid>https://loveyouk.top/search/</guid>
-        <description></description>
-        </item>
-        <item>
-        <title>关于</title>
-        <link>https://loveyouk.top/%E5%85%B3%E4%BA%8E/</link>
-        <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-        
-        <guid>https://loveyouk.top/%E5%85%B3%E4%BA%8E/</guid>
-        <description>&lt;p&gt;Hello，欢迎来到我的blog。这里存放一些SAS 技术日志，个人旅拍的图片，and一些碎碎念。&lt;/br&gt;
-感谢你的访问，希望能对你有所帮助，如有疑问，欢迎留言讨论，THX。&lt;/p&gt;
 </description>
         </item>
         
