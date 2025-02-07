@@ -11,7 +11,7 @@
 <meta property='og:description' content="Hello，欢迎来到我的blog。这里存放一些SAS 技术日志，个人旅拍的图片，and一些碎碎念。 感谢你的访问，希望能对你有所帮助，如有疑问，欢迎留言讨论，THX。\n">
 <meta property='og:url' content='https://loveyouk.top/%E5%85%B3%E4%BA%8E/'>
 <meta property='og:site_name' content='LOVEYOUK'>
-<meta property='og:type' content='article'><meta property='article:section' content='Page' /><meta property='article:modified_time' content='2025-02-07T12:31:30&#43;00:00'/>
+<meta property='og:type' content='article'><meta property='article:section' content='Page' /><meta property='article:modified_time' content='2025-02-07T14:11:40&#43;00:00'/>
 <meta name="twitter:title" content="关于">
 <meta name="twitter:description" content="Hello，欢迎来到我的blog。这里存放一些SAS 技术日志，个人旅拍的图片，and一些碎碎念。 感谢你的访问，希望能对你有所帮助，如有疑问，欢迎留言讨论，THX。\n">
     </head>
@@ -335,7 +335,7 @@
 
 
         <span>
-            最后更新于 2025-02-07 12:31
+            最后更新于 2025-02-07 14:11
         </span>
     </section></footer>
 
@@ -350,51 +350,54 @@
      
     
         
-    <script src="https://utteranc.es/client.js" 
-        repo=""
-        issue-term=""
-        
+    <script src="https://giscus.app/client.js"
+        data-repo="loveyouk/sasblogmessage"
+        data-repo-id="R_kgDON146ug"
+        data-category="Announcements"
+        data-category-id="DIC_kwDON146us4Cmv1N"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="bottom"
+        data-theme="preferred_color_scheme"
+        data-lang="en"
         crossorigin="anonymous"
-        async
-        >
+        async>
 </script>
-
-<style>
-    .utterances {
-        max-width: unset;
-    }
-</style>
-
 <script>
-    let utterancesLoaded = false;
-
-    function setUtterancesTheme(theme) {
-        let utterances = document.querySelector('.utterances iframe');
-        if (utterances) {
-            utterances.contentWindow.postMessage(
+    function setGiscusTheme(theme) {
+        let giscus = document.querySelector("iframe.giscus-frame");
+        if (giscus) {
+            giscus.contentWindow.postMessage(
                 {
-                    type: 'set-theme',
-                    theme: `github-${theme}`
+                    giscus: {
+                        setConfig: {
+                            theme: theme,
+                        },
+                    },
                 },
-                'https://utteranc.es'
+                "https://giscus.app"
             );
         }
     }
 
-    addEventListener('message', event => {
-        if (event.origin !== 'https://utteranc.es') return;
+    (function () {
+        addEventListener("message", (e) => {
+            if (event.origin !== "https://giscus.app") return;
+            handler();
+        });
+        window.addEventListener("onColorSchemeChange", handler);
 
-        
-        utterancesLoaded = true;
-        setUtterancesTheme(document.documentElement.dataset.scheme)
-    });
-
-    window.addEventListener('onColorSchemeChange', (e) => {
-        if (!utterancesLoaded) return;
-        setUtterancesTheme(e.detail)
-    })
+        function handler() {
+            if (document.documentElement.dataset.scheme === "light") {
+                setGiscusTheme('preferred_color_scheme');
+            } else {
+                setGiscusTheme('preferred_color_scheme');
+            }
+        }
+    })();
 </script>
-
 
     
 
