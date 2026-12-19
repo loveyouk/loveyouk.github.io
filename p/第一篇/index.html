@@ -2,19 +2,21 @@
 <html lang="zh-cn" dir="ltr">
     <head><meta charset='utf-8'>
 <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
-<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="Begin 前言 这是2025年决定折腾blog,建站完成后的第一篇文章，来碎碎念记录一下\rblog采用了hugo+stack主题，对这块相关的原理和语言，不可以说是理论荒漠吧，至少是一窍不通。大部分都是参考网上的教程，这里感谢xxx和XXX两位大佬。\r搭建过程 下载 hugo 可以访问官网，下载zzzz\r顺便去取theme页面下载stack主题\r本地搭建 选择一个存储位置作为blog的存放目录&lt;不要在桌面&gt;\r1.hugo 新建站点 cmd 进入该路径，输入 1 hugo new site blog blog 可以替换为你想新建的站点目录\r新建完成后可见站点目录（root目录，如有在ROOT下添加文件则在此目录下添加）\r2.hugo 本地测试\r将hugo.exe文件复制进blog目录\rCMD 进入该目录\r将stack主题压缩包，解压至theme下\rexample文件夹下存放主题测试文件，将其中文件复制到root文件夹下直接覆盖\rcmd 运行\r1 hugo server -D note: 此处若提示远程文件无法访问或者下载，则需要挂载魔法\r打开浏览器 访问 https:\\\\localhost:1313 &lt;CMD窗口会提示&gt; 即可查看\r推送github及自动搭建 1.下载GIT，安装git就不多讲了讲一个坑，win系统下和linux系统下回车符号不一样\r有可能因为此原因导致本地元素正常加载，推送到github后加载资源异常\r&lt;git add 时 会报错&gt;\r解决方案：运行以下代码\r1 git config --global core.autocrlf false 2.搭建推送仓库\r登录Github\r新建仓库\r仓库设置\r本地设置\r推送本地文件到仓库\r3.搭建页面仓库\r新建仓库\r仓库设置\r前面设置正确的话此处会由推送仓库部署到这里，需要等几分钟\r域名 1。注册域名\r2.添加解析记录\r3.等待1天\r主题美化 此处参考XXXblog进行美化不在赘述\r第一篇文章 1.新建文章\r1 hugo new post \\testblog\\test.md 会在content\\post 目录下新建testblog文件夹，新建test.md文件\r2.编写文章\r此处需要学习MARKDOWN语法，自行学习\r随便打句话，\rnote: 关于图片和其他资源\r图片等blog中引用的资源需要放在staic文件夹下才能加载，\r如果使用图床则添加图片链接即可\r">
+<meta name='viewport' content='width=device-width, initial-scale=1'><meta name='description' content="Begin 前言 这是2025年决定折腾blog，建站完成后的第一篇文章，来碎碎念记录一下。\nblog采用了 Hugo + Stack 主题，对这块相关的原理和语言，不可以说是理论荒漠吧，至少是一窍不通。大部分都是参考网上的教程，这里感谢 xxx 和 XXX 两位大佬。\n">
 <title>第一篇</title>
 
 <link rel='canonical' href='https://loveyouk.top/p/%E7%AC%AC%E4%B8%80%E7%AF%87/'>
 
-<link rel="stylesheet" href="/scss/style.min.1928a83dcb2fd2fcbb13d3ad4f780b8488020b7662360051c9d93ba11c9eb1af.css"><meta property='og:title' content="第一篇">
-<meta property='og:description' content="Begin 前言 这是2025年决定折腾blog,建站完成后的第一篇文章，来碎碎念记录一下\rblog采用了hugo+stack主题，对这块相关的原理和语言，不可以说是理论荒漠吧，至少是一窍不通。大部分都是参考网上的教程，这里感谢xxx和XXX两位大佬。\r搭建过程 下载 hugo 可以访问官网，下载zzzz\r顺便去取theme页面下载stack主题\r本地搭建 选择一个存储位置作为blog的存放目录&lt;不要在桌面&gt;\r1.hugo 新建站点 cmd 进入该路径，输入 1 hugo new site blog blog 可以替换为你想新建的站点目录\r新建完成后可见站点目录（root目录，如有在ROOT下添加文件则在此目录下添加）\r2.hugo 本地测试\r将hugo.exe文件复制进blog目录\rCMD 进入该目录\r将stack主题压缩包，解压至theme下\rexample文件夹下存放主题测试文件，将其中文件复制到root文件夹下直接覆盖\rcmd 运行\r1 hugo server -D note: 此处若提示远程文件无法访问或者下载，则需要挂载魔法\r打开浏览器 访问 https:\\\\localhost:1313 &lt;CMD窗口会提示&gt; 即可查看\r推送github及自动搭建 1.下载GIT，安装git就不多讲了讲一个坑，win系统下和linux系统下回车符号不一样\r有可能因为此原因导致本地元素正常加载，推送到github后加载资源异常\r&lt;git add 时 会报错&gt;\r解决方案：运行以下代码\r1 git config --global core.autocrlf false 2.搭建推送仓库\r登录Github\r新建仓库\r仓库设置\r本地设置\r推送本地文件到仓库\r3.搭建页面仓库\r新建仓库\r仓库设置\r前面设置正确的话此处会由推送仓库部署到这里，需要等几分钟\r域名 1。注册域名\r2.添加解析记录\r3.等待1天\r主题美化 此处参考XXXblog进行美化不在赘述\r第一篇文章 1.新建文章\r1 hugo new post \\testblog\\test.md 会在content\\post 目录下新建testblog文件夹，新建test.md文件\r2.编写文章\r此处需要学习MARKDOWN语法，自行学习\r随便打句话，\rnote: 关于图片和其他资源\r图片等blog中引用的资源需要放在staic文件夹下才能加载，\r如果使用图床则添加图片链接即可\r">
+<link rel="stylesheet" href="/scss/style.min.1d73d1479c5ec4b6ea045d51f8bf23750457de2fc28b1e3b94ce3c436f16858b.css"><meta property='og:title' content="第一篇">
+<meta property='og:description' content="Begin 前言 这是2025年决定折腾blog，建站完成后的第一篇文章，来碎碎念记录一下。\nblog采用了 Hugo + Stack 主题，对这块相关的原理和语言，不可以说是理论荒漠吧，至少是一窍不通。大部分都是参考网上的教程，这里感谢 xxx 和 XXX 两位大佬。\n">
 <meta property='og:url' content='https://loveyouk.top/p/%E7%AC%AC%E4%B8%80%E7%AF%87/'>
 <meta property='og:site_name' content='LOVEYOUK'>
-<meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:published_time' content='2025-01-06T10:59:18&#43;08:00'/><meta property='article:modified_time' content='2025-02-07T14:11:40&#43;00:00'/><meta property='og:image' content='https://loveyouk.top/helena-hertz-wWZzXlDpMog-unsplash01.jpg' />
+<meta property='og:type' content='article'><meta property='article:section' content='Post' /><meta property='article:published_time' content='2025-01-06T10:59:18&#43;08:00'/><meta property='article:modified_time' content='2026-12-19T14:19:24&#43;00:00'/><meta property='og:image' content='https://loveyouk.top/helena-hertz-wWZzXlDpMog-unsplash01.jpg' />
 <meta name="twitter:title" content="第一篇">
-<meta name="twitter:description" content="Begin 前言 这是2025年决定折腾blog,建站完成后的第一篇文章，来碎碎念记录一下\rblog采用了hugo+stack主题，对这块相关的原理和语言，不可以说是理论荒漠吧，至少是一窍不通。大部分都是参考网上的教程，这里感谢xxx和XXX两位大佬。\r搭建过程 下载 hugo 可以访问官网，下载zzzz\r顺便去取theme页面下载stack主题\r本地搭建 选择一个存储位置作为blog的存放目录&lt;不要在桌面&gt;\r1.hugo 新建站点 cmd 进入该路径，输入 1 hugo new site blog blog 可以替换为你想新建的站点目录\r新建完成后可见站点目录（root目录，如有在ROOT下添加文件则在此目录下添加）\r2.hugo 本地测试\r将hugo.exe文件复制进blog目录\rCMD 进入该目录\r将stack主题压缩包，解压至theme下\rexample文件夹下存放主题测试文件，将其中文件复制到root文件夹下直接覆盖\rcmd 运行\r1 hugo server -D note: 此处若提示远程文件无法访问或者下载，则需要挂载魔法\r打开浏览器 访问 https:\\\\localhost:1313 &lt;CMD窗口会提示&gt; 即可查看\r推送github及自动搭建 1.下载GIT，安装git就不多讲了讲一个坑，win系统下和linux系统下回车符号不一样\r有可能因为此原因导致本地元素正常加载，推送到github后加载资源异常\r&lt;git add 时 会报错&gt;\r解决方案：运行以下代码\r1 git config --global core.autocrlf false 2.搭建推送仓库\r登录Github\r新建仓库\r仓库设置\r本地设置\r推送本地文件到仓库\r3.搭建页面仓库\r新建仓库\r仓库设置\r前面设置正确的话此处会由推送仓库部署到这里，需要等几分钟\r域名 1。注册域名\r2.添加解析记录\r3.等待1天\r主题美化 此处参考XXXblog进行美化不在赘述\r第一篇文章 1.新建文章\r1 hugo new post \\testblog\\test.md 会在content\\post 目录下新建testblog文件夹，新建test.md文件\r2.编写文章\r此处需要学习MARKDOWN语法，自行学习\r随便打句话，\rnote: 关于图片和其他资源\r图片等blog中引用的资源需要放在staic文件夹下才能加载，\r如果使用图床则添加图片链接即可\r"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:description" content="Begin 前言 这是2025年决定折腾blog，建站完成后的第一篇文章，来碎碎念记录一下。\nblog采用了 Hugo + Stack 主题，对这块相关的原理和语言，不可以说是理论荒漠吧，至少是一窍不通。大部分都是参考网上的教程，这里感谢 xxx 和 XXX 两位大佬。\n"><meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content='https://loveyouk.top/helena-hertz-wWZzXlDpMog-unsplash01.jpg' />
+    <link rel="shortcut icon" href="/favicon.ico" />
+
     </head>
     <body class="
     article-page
@@ -58,7 +60,7 @@
                     
                     
                         
-                        <img src="/img/avatar_hu_84a0845a2bc824ee.png" width="300"
+                        <img src="/img/avatar_hu_89475c8163fe0663.png" width="300"
                             height="300" class="site-logo" loading="lazy" alt="Avatar">
                     
                 
@@ -85,15 +87,14 @@
                     >
                         
                         
-                            <?xml version="1.0" encoding="utf-8"?>
-
-<!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
-<svg width="800px" height="800px" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-    <g>
-        <path fill="none" d="M0 0h24v24H0z"/>
-        <path d="M7.172 2.757L10.414 6h3.171l3.243-3.242a1 1 0 0 1 1.415 1.415l-1.829 1.827L18.5 6A3.5 3.5 0 0 1 22 9.5v8a3.5 3.5 0 0 1-3.5 3.5h-13A3.5 3.5 0 0 1 2 17.5v-8A3.5 3.5 0 0 1 5.5 6h2.085L5.757 4.171a1 1 0 0 1 1.415-1.415zM18.5 8h-13a1.5 1.5 0 0 0-1.493 1.356L4 9.5v8a1.5 1.5 0 0 0 1.356 1.493L5.5 19h13a1.5 1.5 0 0 0 1.493-1.356L20 17.5v-8A1.5 1.5 0 0 0 18.5 8zM8 11a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0v-2a1 1 0 0 1 1-1zm8 0a1 1 0 0 1 1 1v2a1 1 0 0 1-2 0v-2a1 1 0 0 1 1-1z"/>
-    </g>
+                            <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-brand-bilibili" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+  <path d="M8 6 6 3M16 6l2-3"/>
+  <rect x="3" y="6" width="18" height="15" rx="4.5"/>
+  <path d="m7 11 3-1M14 10l3 1"/>
+  <path d="M9 15q1.5 2 3 0q1.5 2 3 0"/>
 </svg>
+
                         
                     </a>
                 </li>
@@ -294,7 +295,7 @@
       <ol>
         <li><a href="#下载">下载</a></li>
         <li><a href="#本地搭建">本地搭建</a></li>
-        <li><a href="#推送github及自动搭建">推送github及自动搭建</a></li>
+        <li><a href="#推送-github-及自动搭建">推送 GitHub 及自动搭建</a></li>
         <li><a href="#域名">域名</a></li>
         <li><a href="#主题美化">主题美化</a></li>
         <li><a href="#第一篇文章">第一篇文章</a></li>
@@ -381,99 +382,115 @@
     
     <h1 id="begin">Begin
 </h1><h2 id="前言">前言
-</h2><pre><code>这是2025年决定折腾blog,建站完成后的第一篇文章，来碎碎念记录一下
-blog采用了hugo+stack主题，对这块相关的原理和语言，不可以说是理论荒漠吧，至少是一窍不通。大部分都是参考网上的教程，这里感谢xxx和XXX两位大佬。
-</code></pre>
+</h2><p>这是2025年决定折腾blog，建站完成后的第一篇文章，来碎碎念记录一下。</p>
+<p>blog采用了 Hugo + Stack 主题，对这块相关的原理和语言，不可以说是理论荒漠吧，至少是一窍不通。大部分都是参考网上的教程，这里感谢 xxx 和 XXX 两位大佬。</p>
 <h2 id="搭建过程">搭建过程
 </h2><h3 id="下载">下载
-</h3><pre><code>hugo 可以访问官网，下载zzzz
-顺便去取theme页面下载stack主题
-</code></pre>
+</h3><p>Hugo 可以访问官网，下载 zzzz。</p>
+<p>顺便去 Theme 页面下载 Stack 主题。</p>
 <h3 id="本地搭建">本地搭建
-</h3><pre><code>选择一个存储位置作为blog的存放目录&lt;不要在桌面&gt;
-1.hugo 新建站点 
-    cmd 进入该路径，输入 
-</code></pre>
+</h3><p>选择一个存储位置作为 blog 的存放目录，<strong>不要在桌面</strong>。</p>
+<ol>
+<li>
+<p>Hugo 新建站点</p>
+<p>cmd 进入该路径，输入：</p>
 <div class="highlight"><div class="chroma">
 <table class="lntable"><tr><td class="lntd">
 <pre tabindex="0" class="chroma"><code><span class="lnt">1
 </span></code></pre></td>
 <td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">      hugo new site blog
+<pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">hugo new site blog
 </span></span></code></pre></td></tr></table>
 </div>
-</div><pre><code>    blog 可以替换为你想新建的站点目录
-    新建完成后可见站点目录（root目录，如有在ROOT下添加文件则在此目录下添加）
-2.hugo 本地测试
-    将hugo.exe文件复制进blog目录
-    CMD 进入该目录
-    将stack主题压缩包，解压至theme下
-    example文件夹下存放主题测试文件，将其中文件复制到root文件夹下直接覆盖
-    cmd 运行
-</code></pre>
+</div><p><code>blog</code> 可以替换成你想新建的站点目录。</p>
+<p>新建完成后可见站点目录：root 目录（如有在 ROOT 下添加文件，则在此目录中添加）。</p>
+</li>
+<li>
+<p>Hugo 本地测试</p>
+<p>将 <code>hugo.exe</code> 文件复制进 blog 目录。</p>
+<p>CMD 进入该目录。</p>
+<p>将 Stack 主题压缩包解压至 <code>theme</code> 下。</p>
+<p><code>example</code> 文件夹下存放主题测试文件，将其中文件复制到 root 文件夹下直接覆盖。</p>
+<p>cmd 运行：</p>
 <div class="highlight"><div class="chroma">
 <table class="lntable"><tr><td class="lntd">
 <pre tabindex="0" class="chroma"><code><span class="lnt">1
 </span></code></pre></td>
 <td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl">hugo server -D
+<pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">hugo server -D
 </span></span></code></pre></td></tr></table>
 </div>
-</div><pre><code>    note: 此处若提示远程文件无法访问或者下载，则需要挂载魔法
-    打开浏览器 访问 https:\\localhost:1313   &lt;CMD窗口会提示&gt;   即可查看
-</code></pre>
-<h3 id="推送github及自动搭建">推送github及自动搭建
-</h3><pre><code>1.下载GIT，安装git就不多讲了讲一个坑，win系统下和linux系统下回车符号不一样
-有可能因为此原因导致本地元素正常加载，推送到github后加载资源异常
-&lt;git add 时 会报错&gt;
-解决方案：运行以下代码
-</code></pre>
+</div><blockquote>
+<p>注意：此处若提示远程文件无法访问或下载，则需要挂载魔法。</p>
+<p>打开浏览器访问 <code>https:\\localhost:1313</code>（CMD 窗口会提示）即可查看。</p>
+</blockquote>
+</li>
+</ol>
+<h3 id="推送-github-及自动搭建">推送 GitHub 及自动搭建
+</h3><ol>
+<li>
+<p>下载 Git，安装 Git 就不多讲了，讲一个坑：Windows 系统和 Linux 系统的回车符号不一样。</p>
+<p>有可能因此导致本地元素正常加载，推送到 GitHub 后加载资源异常。</p>
+<p>如果 <code>&lt;git add 时 会报错&gt;</code>，解决方案是运行以下代码：</p>
 <div class="highlight"><div class="chroma">
 <table class="lntable"><tr><td class="lntd">
 <pre tabindex="0" class="chroma"><code><span class="lnt">1
 </span></code></pre></td>
 <td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl">    git config --global core.autocrlf false
+<pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">git config --global core.autocrlf <span class="nb">false</span>
 </span></span></code></pre></td></tr></table>
 </div>
-</div><pre><code>2.搭建推送仓库
-    登录Github
-    新建仓库
-    仓库设置
-    本地设置
-    推送本地文件到仓库
-3.搭建页面仓库
-    新建仓库
-    仓库设置
-    前面设置正确的话此处会由推送仓库部署到这里，需要等几分钟
-</code></pre>
+</div></li>
+<li>
+<p>搭建推送仓库</p>
+<ul>
+<li>登录 GitHub</li>
+<li>新建仓库</li>
+<li>仓库设置</li>
+<li>本地设置</li>
+<li>推送本地文件到仓库</li>
+</ul>
+</li>
+<li>
+<p>搭建页面仓库</p>
+<ul>
+<li>新建仓库</li>
+<li>仓库设置</li>
+<li>前面设置正确的话，此处会由推送仓库部署到这里，需要等几分钟</li>
+</ul>
+</li>
+</ol>
 <h3 id="域名">域名
-</h3><pre><code>1。注册域名
-2.添加解析记录
-3.等待1天
-</code></pre>
+</h3><ol>
+<li>注册域名</li>
+<li>添加解析记录</li>
+<li>等待 1 天</li>
+</ol>
 <h3 id="主题美化">主题美化
-</h3><pre><code>此处参考XXXblog进行美化不在赘述
-</code></pre>
+</h3><p>此处参考 XXX blog 进行美化，不再赘述。</p>
 <h3 id="第一篇文章">第一篇文章
-</h3><pre><code>1.新建文章
-</code></pre>
+</h3><ol>
+<li>
+<p>新建文章</p>
 <div class="highlight"><div class="chroma">
 <table class="lntable"><tr><td class="lntd">
 <pre tabindex="0" class="chroma"><code><span class="lnt">1
 </span></code></pre></td>
 <td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl">    hugo new post \testblog\test.md
+<pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">hugo new post <span class="se">\t</span>estblog<span class="se">\t</span>est.md
 </span></span></code></pre></td></tr></table>
 </div>
-</div><pre><code>    会在content\post 目录下新建testblog文件夹，新建test.md文件
-2.编写文章
-    此处需要学习MARKDOWN语法，自行学习
-    随便打句话，
-    note: 关于图片和其他资源
-         图片等blog中引用的资源需要放在staic文件夹下才能加载，
-        如果使用图床则添加图片链接即可
-</code></pre>
+</div><p>会在 <code>content\post</code> 目录下新建 <code>testblog</code> 文件夹，新建 <code>test.md</code> 文件。</p>
+</li>
+<li>
+<p>编写文章</p>
+<ul>
+<li>此处需要学习 Markdown 语法，自行学习。</li>
+<li>随便打句话。</li>
+<li>注意：关于图片和其他资源，图片等 blog 中引用的资源需要放在 <code>static</code> 文件夹下才能加载。如果使用图床，则添加图片链接即可。</li>
+</ul>
+</li>
+</ol>
 <p><img src="/20250106/cat.JPG"
 	
 	
@@ -501,7 +518,7 @@ blog采用了hugo+stack主题，对这块相关的原理和语言，不可以说
 
 
         <span>
-            最后更新于 2025-02-07 14:11
+            最后更新于 2026-12-19 14:19
         </span>
     </section></footer>
 
@@ -595,7 +612,9 @@ blog采用了hugo+stack主题，对这块相关的原理和语言，不可以说
     <section class="copyright">
         &copy; 
         
-        2025 loveyouk
+            2025 - 
+        
+        2026 loveyouk
     </br>小舟从此逝，江海寄余生
     </section>
     
@@ -644,7 +663,7 @@ blog采用了hugo+stack主题，对这块相关的原理和语言，不可以说
         
         
         
-        <p>发布了 7 篇文章 | 共 1.9 K 字</p>
+        <p>发布了 7 篇文章 | 共 1.8 K 字</p>
         <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> theme <b><a href="https://github.com/CaiJimmy/hugo-theme-stack" target="_blank" rel="noopener" data-version="3.27.0">Stack</a></b> <a>designed by Jimmy</a></br>
         <a>总访客数: </a><span id='busuanzi_value_site_uv'>Loading</span> <a> | </a> <a>总访问量: </a><span id='busuanzi_value_site_pv'>Loading</span></br>
 
@@ -740,7 +759,7 @@ blog采用了hugo+stack主题，对这块相关的原理和语言，不可以说
                 src="https://cdn.jsdelivr.net/npm/node-vibrant@3.1.6/dist/vibrant.min.js"integrity="sha256-awcR2jno4kI5X0zL8ex0vi2z&#43;KMkF24hUW8WePSA9HM="crossorigin="anonymous"
                 
                 >
-            </script><script type="text/javascript" src="/ts/main.1e9a3bafd846ced4c345d084b355fb8c7bae75701c338f8a1f8a82c780137826.js" defer></script>
+            </script><script type="text/javascript" src="/ts/main.5b619491b3771e8d221b7b68a56db0d43326b77b2e7be07f89ca1fddd152b939.js" defer></script>
 <script>
     (function () {
         const customFont = document.createElement('link');
